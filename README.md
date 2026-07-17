@@ -1,9 +1,9 @@
 # Toolkit Parity Agent
 An AI agent platform that audits 100 developer APIs for buildability, auth methods, self-serve access, and MCP coverage.
 
-**Live Case Study URL**: [https://composio-research-report.vercel.app](https://composio-research-report.vercel.app)
+**Live Case Study URL**: [https://composio-sigma.vercel.app/](https://composio-sigma.vercel.app/)
 
-**Source Repo URL**: [https://github.com/MasterJi27/composio-toolkit-assessment](https://github.com/MasterJi27/composio-toolkit-assessment)
+**Source Repo URL**: [https://github.com/PanditG4303/composio.git](https://github.com/PanditG4303/composio.git)
 
 ---
 
