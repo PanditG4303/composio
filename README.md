@@ -12,7 +12,7 @@ An AI agent platform that audits 100 developer APIs for buildability, auth metho
 ### 1. Setup Environment
 ```bash
 # Clone the repository
-git clone https://github.com/MasterJi27/composio-toolkit-assessment.git
+git clone https://github.com/PanditG4303/composio.git
 cd composio-toolkit-assessment
 
 # Create and activate virtual environment
